@@ -436,6 +436,21 @@
   .actor p b{color:var(--fg);font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;display:block;margin-bottom:.1rem}
   .actor p.never b{color:#c4b5fd}
   .actor[aria-pressed="true"]{border-color:var(--theme);box-shadow:0 0 0 1px var(--theme),0 10px 40px -14px var(--theme)}
+  /* Téléphone et petite tablette : aucune colonne ne doit dépasser l'écran */
+  @media (max-width:760px){
+    .pipe{flex-wrap:wrap;justify-content:center;gap:.9rem .4rem}
+    .pipe .trk{display:none}
+    .tone{flex-wrap:wrap}
+    .slist{grid-template-columns:minmax(0,1fr)}
+    .slist>li,.sitem{min-width:0;max-width:100%}
+    .sitem>div,.sitem h3,.sitem p,.sitem .where{min-width:0;overflow-wrap:anywhere}
+    .setup,.team,.acgrid,.demo,.gal,.detail,.quiz,.dgrid,.fdetail{grid-template-columns:minmax(0,1fr)}
+    .slide{padding-bottom:110px}
+    .wrap>*,.setup>*,.twocol>*,.card{min-width:0;max-width:100%}
+    .envbox{max-width:100%;overflow-x:auto}
+    .card>*{min-width:0}
+    .card[style*="display:grid"]{grid-template-columns:minmax(0,1fr)}
+  }
 </style>
 <script type="importmap">{"imports":{
   "three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
