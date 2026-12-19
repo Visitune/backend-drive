@@ -1,4 +1,8 @@
-# Applications dont les données restent chez l'utilisateur (Google Drive + Sheets)
+# Backend Drive
+
+*Vos données, votre Drive (BYOD, « bring your own data »).*
+
+**Applications dont les données restent chez l'utilisateur (Google Drive + Sheets).**
 
 Kit pour comprendre, présenter et décliner une famille d'applications : une page web installable (PWA) qui écrit les données **dans le Drive de l'utilisateur** (un classeur Google Sheets, un dossier de photos), sans serveur ni base de données.
 
